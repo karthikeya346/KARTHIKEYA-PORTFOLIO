@@ -3,7 +3,7 @@
 Welcome to the repository for my personal portfolio website. This project showcases my academic background, technical skills, and key projects that I have worked on during my studies in Computer Science Engineering (Artificial Intelligence and Machine Learning).
 
 ## 🚀 Live Demo
-*(Add your live URL here once deployed, e.g., https://karthikeya346.github.io/KARTHIKEYA-PORTFOLIO/)*
+https://karthikeya-portfolio-rho.vercel.app/
 
 ## 👨‍💻 About Me
 I am Karthikeya Saran, an AIML student at SRM Institute of Science and Technology. I am passionate about building software products, intelligent systems, and practical digital solutions. My current focus is on software engineering, full-stack development, and machine learning.
